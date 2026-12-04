@@ -1,0 +1,7 @@
+bash
+git init
+git add .
+git commit -m "Primeira versão do Condo360"
+git branch -M main
+git remote add origin https://github.com/ffernandes-derpy/gestao-condominial.git
+git push -u origin main
