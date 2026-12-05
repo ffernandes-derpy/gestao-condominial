@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body { background: #F2F5F6; color: #14262D; }
+html { -webkit-text-size-adjust: 100%; }
+body { overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; font-family: var(--fonte), system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+
+@layer components {
+  .cartao { @apply rounded-xl border border-linha bg-white; }
+  .titulo-pagina { @apply text-2xl font-bold tracking-tight text-tinta; }
+  .rotulo { @apply mb-1 block text-sm font-semibold text-tinta-2; }
+  .campo { @apply w-full rounded-lg border border-linha bg-white px-3 py-2.5 text-base text-tinta placeholder:text-slate-400 focus:border-marca focus:outline-none focus:ring-2 focus:ring-marca/30; }
+  .btn { @apply min-h-11 inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marca focus-visible:ring-offset-2 disabled:opacity-50; }
+  .btn-primario { @apply btn bg-marca text-white hover:bg-marca-escuro; }
+  .btn-sec { @apply btn border border-linha bg-white text-tinta hover:bg-fundo; }
+  .btn-perigo { @apply btn border border-red-200 bg-white text-red-700 hover:bg-red-50; }
+  .erro { @apply rounded-lg bg-red-50 px-3 py-2 text-sm text-red-800; }
+  .ok { @apply rounded-lg bg-emerald-50 px-3 py-2 text-sm text-emerald-800; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
